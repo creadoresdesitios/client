@@ -4,17 +4,17 @@
     "url": "https://www.creadoresdesitios.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/www.creadoresdesitios.com.ar.ico",
     "slug": "creadores-de-sitios",
-    "status": "down",
-    "uptime": "98.26%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "86.92%",
-    "uptimeMonth": "66.24%",
-    "uptimeYear": "91.59%",
-    "time": 6895,
-    "timeDay": 5838,
-    "timeWeek": 8403,
-    "timeMonth": 6224,
-    "timeYear": 7924,
+    "status": "up",
+    "uptime": "98.25%",
+    "uptimeDay": "72.50%",
+    "uptimeWeek": "82.99%",
+    "uptimeMonth": "65.45%",
+    "uptimeYear": "91.52%",
+    "time": 6904,
+    "timeDay": 8658,
+    "timeWeek": 8787,
+    "timeMonth": 6385,
+    "timeYear": 7928,
     "dailyMinutesDown": {
       "2026-09-28": 270,
       "2026-09-29": 736,
@@ -88,7 +88,7 @@
       "2026-12-08": 50,
       "2026-12-10": 1007,
       "2026-12-12": 312,
-      "2026-12-16": 0
+      "2026-12-16": 396
     }
   },
   {
