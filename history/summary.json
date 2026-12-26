@@ -4,17 +4,17 @@
     "url": "https://www.creadoresdesitios.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/www.creadoresdesitios.com.ar.ico",
     "slug": "creadores-de-sitios",
-    "status": "down",
-    "uptime": "98.23%",
-    "uptimeDay": "97.25%",
-    "uptimeWeek": "80.23%",
-    "uptimeMonth": "69.60%",
-    "uptimeYear": "91.40%",
-    "time": 7037,
-    "timeDay": 7009,
-    "timeWeek": 8912,
-    "timeMonth": 7055,
-    "timeYear": 8006,
+    "status": "up",
+    "uptime": "98.22%",
+    "uptimeDay": "73.32%",
+    "uptimeWeek": "79.16%",
+    "uptimeMonth": "69.01%",
+    "uptimeYear": "91.34%",
+    "time": 7036,
+    "timeDay": 4281,
+    "timeWeek": 8887,
+    "timeMonth": 7074,
+    "timeYear": 7999,
     "dailyMinutesDown": {
       "2026-10-04": 902,
       "2026-10-05": 1165,
@@ -91,7 +91,7 @@
       "2026-12-22": 521,
       "2026-12-23": 433,
       "2026-12-25": 166,
-      "2026-12-26": 40
+      "2026-12-26": 384
     }
   },
   {
@@ -108,7 +108,7 @@
     "time": 119,
     "timeDay": 133,
     "timeWeek": 91,
-    "timeMonth": 86,
+    "timeMonth": 85,
     "timeYear": 105,
     "dailyMinutesDown": {
       "2026-04-11": 33,
@@ -132,7 +132,7 @@
     "time": 284,
     "timeDay": 259,
     "timeWeek": 204,
-    "timeMonth": 252,
+    "timeMonth": 254,
     "timeYear": 277,
     "dailyMinutesDown": {
       "2026-04-07": 82
