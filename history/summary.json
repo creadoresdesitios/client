@@ -6,14 +6,14 @@
     "slug": "creadores-de-sitios",
     "status": "up",
     "uptime": "98.19%",
-    "uptimeDay": "56.62%",
+    "uptimeDay": "59.97%",
     "uptimeWeek": "54.16%",
     "uptimeMonth": "66.70%",
     "uptimeYear": "91.16%",
     "time": 7108,
-    "timeDay": 7809,
+    "timeDay": 10804,
     "timeWeek": 7769,
-    "timeMonth": 7583,
+    "timeMonth": 7595,
     "timeYear": 8029,
     "dailyMinutesDown": {
       "2026-10-08": 602,
@@ -132,7 +132,7 @@
     "time": 282,
     "timeDay": 209,
     "timeWeek": 249,
-    "timeMonth": 248,
+    "timeMonth": 246,
     "timeYear": 277,
     "dailyMinutesDown": {
       "2026-04-07": 82
